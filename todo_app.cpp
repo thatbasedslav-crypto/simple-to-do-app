@@ -26,8 +26,8 @@ void deleteTask(std::vector<std::string>& vecarg)
     int coord;
     std::cout<<"Task number: ";
     std::cin>>user_choice;
+    if(vecarg.empty()){std::cout<<"\nNo tasks available.\n"; return;}
     if(user_choice<1||user_choice>vecarg.size()){std::cout<<"\nInvalid task number\n"; return;}
-    if(vecarg.empty()){std::cout<<"\nNo tasks available.\n\n"; return;}
     std::cout<<"\nTask "<<'"'<<vecarg[user_choice-1]<<'"'<<" removed successfully!";
     for(int e=0;e<vecarg.size();e++) {if(user_choice==e+1){coord=e;}};
     vecarg.erase(vecarg.begin() + coord);
