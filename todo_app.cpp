@@ -36,7 +36,6 @@ void deleteTask(std::vector<std::string>& vecarg)
 }
 
 int main() {
-    // TODO: Напишите здесь свой код
     std::cout<<"=== TO/DO APPLICATION ===\n\nMenu Options:\n1. Add Task\n2. View Tasks\n3. Remove Task\n4. Quit"<<std::endl;
     int mnCh;
     do 
