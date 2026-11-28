@@ -43,7 +43,7 @@ int main() {
         std::string taskNam;
         std::cout<<"\nChoose an option: ";
         std::cin>>mnCh;
-        if(mnCh!=1&&mnCh!=2&&mnCh!=3&&mnCh!=4){;std::cout<<"Invalid choice. Please try again."<<std::endl;} else {
+        if(mnCh!=1&&mnCh!=2&&mnCh!=3&&mnCh!=4){;std::cout<<"\nInvalid choice. Please try again."<<std::endl;} else {
             switch (mnCh) 
             {
                 case 1 : std::getline(std::cin, taskNam); AddTask(tasks); break;
