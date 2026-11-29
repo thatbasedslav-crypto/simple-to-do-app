@@ -61,4 +61,5 @@ int main() {
             }
         }
     } while(mnCh!=5);
+    return 0;
 }
