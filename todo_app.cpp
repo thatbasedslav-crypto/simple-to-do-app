@@ -34,23 +34,30 @@ void deleteTask(std::vector<std::string>& vecarg)
     std::cout<<"\nTotal tasks: "<<vecarg.size()<<std::endl;
     for(int u=0;u<std::size(vecarg);u++){std::cout<<u+1<<". "<<vecarg[u]<<std::endl;}
 }
+void EraseAllTasks(std::vector<std::string>& vecarg)
+{
+    if(vecarg.empty()){std::cout<<"\nNo tasks to erase\n"; return;}
+    std::cout<<"\nTask list was successfully erased\n";
+    vecarg.clear();
+}
 
 int main() {
-    std::cout<<"=== TO/DO APPLICATION ===\n\nMenu Options:\n1. Add Task\n2. View Tasks\n3. Remove Task\n4. Quit"<<std::endl;
+    std::cout<<"=== TO/DO APPLICATION ===\n\nMenu Options:\n1. Add Task\n2. View Tasks\n3. Remove Task\n4. Erase Task List\n5. Quit"<<std::endl;
     int mnCh;
     do 
     {
         std::string taskNam;
         std::cout<<"\nChoose an option: ";
         std::cin>>mnCh;
-        if(mnCh!=1&&mnCh!=2&&mnCh!=3&&mnCh!=4){;std::cout<<"\nInvalid choice. Please try again."<<std::endl;} else {
+        if(mnCh>5||mnCh<1){;std::cout<<"\nInvalid choice. Please try again."<<std::endl;} else {
             switch (mnCh) 
             {
                 case 1 : std::getline(std::cin, taskNam); AddTask(tasks); break;
                 case 2 : ShowTasks(tasks); break;
                 case 3 : deleteTask(tasks); break;
-                case 4 : std::cout<<"\nThank you for using Task List Tool!\n"; break;
+                case 4 : EraseAllTasks(tasks); break;
+                case 5 : std::cout<<"\nThank you for using To/Do App!\n\n"; break;
             }
         }
-    } while(mnCh!=4);
+    } while(mnCh!=5);
 }
