@@ -49,6 +49,7 @@ int main() {
         std::string taskNam;
         std::cout<<"\nChoose an option: ";
         std::cin>>mnCh;
+        if(!(std::cin)){std::cout<<"\nAn error has occured. Program has to shut down\n\n"; break;}
         if(mnCh>5||mnCh<1){;std::cout<<"\nInvalid choice. Please try again."<<std::endl;} else {
             switch (mnCh) 
             {
@@ -56,7 +57,7 @@ int main() {
                 case 2 : ShowTasks(tasks); break;
                 case 3 : deleteTask(tasks); break;
                 case 4 : EraseAllTasks(tasks); break;
-                case 5 : std::cout<<"\nThank you for using To/Do App!\n\n"; break;
+                case 5 : std::cout<<"\nThank you for using To/Do App!\n"; break;
             }
         }
     } while(mnCh!=5);
